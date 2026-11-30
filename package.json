@@ -1,0 +1,17 @@
+{
+  "name": "discord-keyword-alerts",
+  "version": "1.0.0",
+  "description": "Watches Discord channels for keywords, then DMs people and/or posts in an alert channel.",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}

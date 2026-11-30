@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "name": "Urgent anywhere (example - replace the IDs)",
+      "keywords": ["urgent", "asap", "help needed"],
+      "dm": ["111111111111111111"],
+      "alertChannel": "222222222222222222",
+      "pingRoles": ["333333333333333333"]
+    },
+    {
+      "name": "Deadlines in #events (example)",
+      "keywords": ["deadline", "due date"],
+      "channels": ["444444444444444444"],
+      "dm": ["111111111111111111"]
+    },
+    {
+      "name": "Money talk in #fundraising (example)",
+      "keywords": ["budget", "invoice", "reimbursement"],
+      "channels": ["555555555555555555"],
+      "alertChannel": "222222222222222222"
+    }
+  ]
+}
