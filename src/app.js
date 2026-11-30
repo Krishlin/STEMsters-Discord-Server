@@ -1,21 +1,23 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { Client, Events, GatewayIntentBits } from 'discord.js';
-import { compileRules } from './matcher.js';
 import { createHandler } from './handler.js';
-
-const configPath = process.env.CONFIG_PATH || fileURLToPath(new URL('../config.json', import.meta.url));
-if (!existsSync(configPath)) {
-  // config.json holds real member/channel IDs, so it is gitignored and each deployment makes its own.
-  console.error(`No config at ${configPath}. Copy config.example.json to config.json and fill in real IDs (README step 5).`);
-  process.exit(1);
-}
-const rules = compileRules(JSON.parse(readFileSync(configPath, 'utf8')));
+import { createCommandHandler, registerCommands } from './commands.js';
+import { createStore } from './store.js';
 
 if (!process.env.DISCORD_TOKEN) {
   console.error('Missing DISCORD_TOKEN. Copy .env.example to .env and fill it in (README step 3).');
   process.exit(1);
 }
+
+const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+
+// Rules are managed in Discord with /alerts and saved to disk. config.json is optional:
+// it only seeds the very first start, before any saved rules exist.
+const configPath = process.env.CONFIG_PATH || here('../config.json');
+const rulesPath = process.env.RULES_PATH || here('../data/rules.json');
+const seedRules = existsSync(configPath) ? JSON.parse(readFileSync(configPath, 'utf8')).rules : [];
+const store = createStore({ path: rulesPath, seedRules });
 
 const client = new Client({
   intents: [
@@ -25,13 +27,21 @@ const client = new Client({
   ],
 });
 
-// Optional safety net: ignore every server except this one.
+// Optional safety nets: ignore every server except this one; let one extra role use /alerts.
 const onlyGuild = process.env.DISCORD_GUILD_ID || null;
+const adminRoleId = process.env.ALERTS_ADMIN_ROLE_ID || null;
 
-client.on(Events.MessageCreate, createHandler({ client, rules, onlyGuild }));
+// store.compiled is read on every message, so /alerts edits take effect immediately.
+client.on(Events.MessageCreate, createHandler({ client, rules: store.compiled, onlyGuild }));
+client.on(Events.InteractionCreate, createCommandHandler({ store, onlyGuild, adminRoleId }));
 
-client.once(Events.ClientReady, (c) => {
-  console.log(`Keyword bot ${c.user.tag} running with ${rules.length} rule(s) in ${c.guilds.cache.size} server(s).`);
+client.once(Events.ClientReady, async (c) => {
+  const servers = await registerCommands(c, onlyGuild);
+  console.log(
+    `Keyword bot ${c.user.tag} is running: ${store.compiled().length} rule(s) loaded from ${store.source}, ` +
+      `/alerts registered in ${servers} server(s).`,
+  );
+  if (servers === 0) console.warn('The bot is not in any server yet. Use the invite link from README step 2.');
 });
 
 await client.login(process.env.DISCORD_TOKEN);

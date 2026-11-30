@@ -97,7 +97,8 @@ test('alertChannelIds lists every alert channel', () => {
 });
 
 test('bad config fails loudly', () => {
-  assert.throws(() => compileRules({ rules: [] }), /non-empty/);
+  assert.deepEqual(compileRules({ rules: [] }), []); // empty is fine: rules can be added with /alerts add
+  assert.throws(() => compileRules({}), /"rules"/);
   assert.throws(() => compileRules({ rules: [{ keywords: [], dm: [U1] }] }), /keywords/);
   assert.throws(() => compileRules({ rules: [{ keywords: ['x'] }] }), /dm.*alertChannel/);
   assert.throws(() => compileRules({ rules: [{ keywords: ['x'], dm: ['not-an-id'] }] }), /not a Discord ID/);

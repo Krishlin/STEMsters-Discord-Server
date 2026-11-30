@@ -38,8 +38,8 @@ function idList(label, field, value) {
 //   pingRoles / pingUsers  roles / users to @mention in the alert channel post (optional)
 // Every rule needs at least one of dm / alertChannel. Use both to get both.
 export function compileRules(config) {
-  if (!config || !Array.isArray(config.rules) || config.rules.length === 0) {
-    throw new Error('config.json must contain a non-empty "rules" array');
+  if (!config || !Array.isArray(config.rules)) {
+    throw new Error('config must contain a "rules" array (it can be empty: add rules later with /alerts add)');
   }
   return config.rules.map((rule, i) => {
     const label = rule.name || `rule #${i + 1}`;

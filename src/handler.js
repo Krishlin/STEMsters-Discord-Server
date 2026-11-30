@@ -21,7 +21,8 @@ const errText = (err) => `${err.code ?? ''} ${err.message}`.trim();
 // Builds the messageCreate handler. Kept separate from the Discord login so it can be
 // tested with fake messages and a fake client.
 export function createHandler({ client, rules, onlyGuild = null, log = console }) {
-  const alertChannels = alertChannelIds(rules);
+  // `rules` is an array, or a function returning the current array (so /alerts edits apply live).
+  const getRules = typeof rules === 'function' ? rules : () => rules;
 
   return async function onMessage(message) {
     // Only plain new messages from people in a server. Skips bots (including this one),
@@ -30,12 +31,14 @@ export function createHandler({ client, rules, onlyGuild = null, log = console }
     if (onlyGuild && message.guildId !== onlyGuild) return;
     if (!message.content) return;
 
+    const currentRules = getRules();
+    const alertChannels = alertChannelIds(currentRules);
     const parentId = message.channel.isThread() ? message.channel.parentId : null;
     // Never watch our own alert channels.
     if (alertChannels.has(message.channelId) || (parentId && alertChannels.has(parentId))) return;
 
     const channelIds = parentId ? [message.channelId, parentId] : [message.channelId];
-    const { dms, alerts } = findMatches(message.cleanContent, channelIds, message.author.id, rules);
+    const { dms, alerts } = findMatches(message.cleanContent, channelIds, message.author.id, currentRules);
     if (dms.size === 0 && alerts.size === 0) return;
 
     // Post in alert channels. Pings are allow-listed so a quoted @everyone never pings anyone.
