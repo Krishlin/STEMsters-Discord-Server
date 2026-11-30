@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { PermissionFlagsBits } from 'discord.js';
 import { createStore } from '../src/store.js';
-import { createCommandHandler, commandDefinitions, describeRule } from '../src/commands.js';
+import { createCommandHandler, commandDefinitions, describeRule, registerGuildCommands } from '../src/commands.js';
 import { createHandler } from '../src/handler.js';
 
 const U1 = '111111111111111111';
@@ -209,4 +209,13 @@ test('rules added with /alerts take effect on the very next message, no restart'
   await run('remove', { name: 'Deadlines' });
   await onMessage(message);
   assert.equal(sent.length, 1); // removed rule stops firing
+});
+
+test('a server joined while running gets /alerts right away, respecting the server pin', async () => {
+  const calls = [];
+  const guild = { id: GUILD, commands: { set: async (defs) => calls.push(defs) } };
+  assert.equal(await registerGuildCommands(guild, GUILD), true);
+  assert.equal(await registerGuildCommands(guild, '777777777777777777'), false);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0][0].name, 'alerts');
 });

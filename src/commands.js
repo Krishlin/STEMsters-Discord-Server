@@ -231,3 +231,11 @@ export async function registerCommands(client, onlyGuild = null) {
   }
   return guilds.length;
 }
+
+// Same, for one server. Used when the bot is invited to a new server while it is running,
+// so /alerts appears right away instead of after the next restart.
+export async function registerGuildCommands(guild, onlyGuild = null) {
+  if (onlyGuild && guild.id !== onlyGuild) return false;
+  await guild.commands.set(commandDefinitions);
+  return true;
+}

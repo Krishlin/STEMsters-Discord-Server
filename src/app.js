@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { Client, Events, GatewayIntentBits } from 'discord.js';
 import { createHandler } from './handler.js';
-import { createCommandHandler, registerCommands } from './commands.js';
+import { createCommandHandler, registerCommands, registerGuildCommands } from './commands.js';
 import { createStore } from './store.js';
 
 if (!process.env.DISCORD_TOKEN) {
@@ -34,6 +34,15 @@ const adminRoleId = process.env.ALERTS_ADMIN_ROLE_ID || null;
 // store.compiled is read on every message, so /alerts edits take effect immediately.
 client.on(Events.MessageCreate, createHandler({ client, rules: store.compiled, onlyGuild }));
 client.on(Events.InteractionCreate, createCommandHandler({ store, onlyGuild, adminRoleId }));
+
+// Invited to a new server while running: register /alerts there too.
+client.on(Events.GuildCreate, async (guild) => {
+  try {
+    if (await registerGuildCommands(guild, onlyGuild)) console.log(`Joined "${guild.name}": /alerts registered.`);
+  } catch (err) {
+    console.error(`Could not register /alerts in "${guild.name}": ${err.message}`);
+  }
+});
 
 client.once(Events.ClientReady, async (c) => {
   const servers = await registerCommands(c, onlyGuild);

@@ -9,6 +9,8 @@ A Discord bot that watches your server's channels for keywords. When one shows u
 
 You do **not** need the Discord desktop app. The bot is created on the Developer Portal website, and everything else works in the browser at <https://discord.com/app>.
 
+For the full deployment and operations guide (hosting, configuration reference, troubleshooting, security), see [GUIDE.md](GUIDE.md).
+
 ## Setup (about 10 minutes)
 
 **1. Create the bot (website only).**
