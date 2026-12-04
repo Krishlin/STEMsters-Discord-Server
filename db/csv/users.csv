@@ -1,0 +1,61 @@
+id,email,password_hash,full_name,discord_user_id,role,chapter_id,created_at
+1,admin1@example.com,pbkdf2_sha256$100000$admin1@example.com$592c486a0d3a449d83585df5c163239552ee8b1da042521f968d02d67d6b4229,Admin One,329244199662109094,admin,,2026-10-21 12:00:00
+2,admin2@example.com,pbkdf2_sha256$100000$admin2@example.com$b8012945157090c8345ad54c6fba2eb63a5672f6cf1e4caa13d45ded2b2b23f7,Admin Two,908572641880232841,admin,,2025-11-02 12:00:00
+3,officer1@example.com,pbkdf2_sha256$100000$officer1@example.com$5821319ec8891ffff7df945ef4a0b492538a49d5f7bb90b7e6efe5bf5d811b8d,Officer 1,354150731582776996,management_officer,,2026-01-28 12:00:00
+4,officer2@example.com,pbkdf2_sha256$100000$officer2@example.com$4cc6af1251961c1bf01d3400c888a33a8ff559dc16033939113b40518dfff6a5,Officer 2,420732049773829548,management_officer,,2026-03-19 12:00:00
+5,officer3@example.com,pbkdf2_sha256$100000$officer3@example.com$5d967936c2690b527808ea4b09ab498f7d56919c8126dfd240c0fbb85ce129ba,Officer 3,904899923045609156,management_officer,,2026-10-31 12:00:00
+6,user1@example.com,pbkdf2_sha256$100000$user1@example.com$9b57ff0fce9a839f7acbdb499b3ba02d29b09353c39cec9072dbc1fb61557ecd,Test User 1,420363845452998774,user,1,2026-04-01 12:00:00
+7,ananya.martinez@example.com,pbkdf2_sha256$100000$ananya.martinez@example.com$b7961c7e7a65f943517342099d158ef8f2fa90aa423ea5ecf54843ee9cac4a82,Ananya Martinez,538026358954537233,user,1,2026-09-12 12:00:00
+8,noah.okafor@example.com,pbkdf2_sha256$100000$noah.okafor@example.com$e559a802b0e6c2a1e68aa489deb7267e6819f1ccae581ce3fdd6696bf65e7a2e,Noah Okafor,404971791897315843,user,1,2026-05-11 12:00:00
+9,ethan.lee@example.com,pbkdf2_sha256$100000$ethan.lee@example.com$c8d93000e1cbf3aee657522b62206a35ea18978adbb8d84d5a93d8ae3800c1da,Ethan Lee,243914765730070149,user,1,2026-03-13 12:00:00
+10,samir.garcia@example.com,pbkdf2_sha256$100000$samir.garcia@example.com$8049a70d45c97201974da4ec3d6741f17f3a231dcaf6af04ce263c7e1f06d364,Samir Garcia,813104722913823150,user,1,2026-01-25 12:00:00
+11,elena.hernandez@example.com,pbkdf2_sha256$100000$elena.hernandez@example.com$d491e1ce1981c2092ecb7aa5b0341189822cccb37b9bdc76700964a003b7742e,Elena Hernandez,180191633762472432,user,1,2026-07-28 12:00:00
+12,ethan.khan@example.com,pbkdf2_sha256$100000$ethan.khan@example.com$27815952f796a46e4a9c1cfaefaa06fd393b24d907a46cabd5a7f043e6b67d09,Ethan Khan,433641601268567690,user,1,2026-07-10 12:00:00
+13,user2@example.com,pbkdf2_sha256$100000$user2@example.com$5495d753a212df431e416d1ccec80e1a10beba13e88ce40b7a91f1ea672f9a8b,Test User 2,368389619487611430,user,2,2026-09-24 12:00:00
+14,samir.williams@example.com,pbkdf2_sha256$100000$samir.williams@example.com$c2ff41e9d6ea5610b6778ba5a99cc79e39765758d35b72eb3464ba1d642ebf9c,Samir Williams,287527404810773569,user,2,2026-03-16 12:00:00
+15,elena.okafor@example.com,pbkdf2_sha256$100000$elena.okafor@example.com$5dc0db230b2e269b05a1f269be5c4a3f386259181d2d82121f105e2dc1d8bffa,Elena Okafor,407804469143312804,user,2,2026-07-19 12:00:00
+16,lucas.wong@example.com,pbkdf2_sha256$100000$lucas.wong@example.com$55c380a49c3bcea232fb796c7df26df550e8591ea72bd9049de0f1eeddc684a1,Lucas Wong,715821345167490561,user,2,2025-12-13 12:00:00
+17,lily.shah@example.com,pbkdf2_sha256$100000$lily.shah@example.com$e502aed63c0902f30e1c2f40ee1a7950c6aea2813f20bc77142ebae1a9cdf8c4,Lily Shah,411228652046253559,user,2,2026-03-12 12:00:00
+18,leah.chen@example.com,pbkdf2_sha256$100000$leah.chen@example.com$3f213769f8fa8fab0ded11422b822395e03eceb124b1dada9afdfe496af16a2f,Leah Chen,994666992709022412,user,2,2025-11-18 12:00:00
+19,user3@example.com,pbkdf2_sha256$100000$user3@example.com$8a413eb4a5d487adf7ee77416a0277f183a14ce484def8929022fc41f55938fc,Test User 3,562511513199020028,user,3,2026-10-06 12:00:00
+20,lucas.lopez@example.com,pbkdf2_sha256$100000$lucas.lopez@example.com$1da43d858cbda664b26d6ac4087aa8c3294da8f11b2ced2a9522f80419a5fdbe,Lucas Lopez,927698802236956910,user,3,2026-01-17 12:00:00
+21,isaac.lopez@example.com,pbkdf2_sha256$100000$isaac.lopez@example.com$f4270e5cbf5a615dc3dbcbf1a1d9d28579d3fb091cbc4c5a74c963f9b1385279,Isaac Lopez,556132525481107121,user,3,2025-12-03 12:00:00
+22,ivy.johnson@example.com,pbkdf2_sha256$100000$ivy.johnson@example.com$c6ebe3d53fbde08fb8e1ba0e6f87761863207f178537cf909d8d1d8429529991,Ivy Johnson,384342155743252509,user,3,2026-06-21 12:00:00
+23,leah.iyer@example.com,pbkdf2_sha256$100000$leah.iyer@example.com$f651181e1de5aaecdf83d67ee66fdf09f90c25481849c9e918ef033b2bf11a88,Leah Iyer,773981763243756550,user,3,2026-06-22 12:00:00
+24,fatima.hernandez@example.com,pbkdf2_sha256$100000$fatima.hernandez@example.com$3080bceed732c6d13f4d5e4a911679609fe2e4602ae8f06418525f7378ab9338,Fatima Hernandez,352859616921898135,user,3,2026-04-13 12:00:00
+25,leo.davis@example.com,pbkdf2_sha256$100000$leo.davis@example.com$fc3666c905a899ac3b5ec8bac469715feaf981a01c2067a32c2a49d324f56ad4,Leo Davis,971357502204532440,user,3,2026-02-24 12:00:00
+26,priya.kim@example.com,pbkdf2_sha256$100000$priya.kim@example.com$98b96e1b833dde6c772a44770d4cbb50db97ba31273ad3139c11adbae3fd87e3,Priya Kim,284446686026812868,user,3,2026-08-17 12:00:00
+27,user4@example.com,pbkdf2_sha256$100000$user4@example.com$1af8647a579ceeedebb3c245d69bd2172437f91562197b50bab1fabbe11ad41f,Test User 4,787612802635050216,user,4,2025-11-20 12:00:00
+28,samir.brown@example.com,pbkdf2_sha256$100000$samir.brown@example.com$ab0fcf855f0d8c52d6df30760f7359db666934734ec648219e2dd1be3d37d33f,Samir Brown,639624780589027225,user,4,2026-01-02 12:00:00
+29,tara.williams@example.com,pbkdf2_sha256$100000$tara.williams@example.com$e9fd3c9b2e9de0738bc666e0da1896c2978a2bea4a54d5487f695d6060a959fb,Tara Williams,884313366770379664,user,4,2026-01-24 12:00:00
+30,aisha.khan@example.com,pbkdf2_sha256$100000$aisha.khan@example.com$ea19a42112b4f284900b5ad8acc12ce5e6cdcb8042dc5a0f9e006cf630554fd6,Aisha Khan,407628496089876240,user,4,2026-02-02 12:00:00
+31,nora.kim@example.com,pbkdf2_sha256$100000$nora.kim@example.com$5063d3e1216feab5081e753b5a0ed12705d76bb9284470886dfdeee8926d491a,Nora Kim,282343474074142362,user,4,2026-06-06 12:00:00
+32,ivy.patel@example.com,pbkdf2_sha256$100000$ivy.patel@example.com$ba77d980067e2f852f8721ddb5c1a7e7198ebfd0de8f958b279dc01754f839ea,Ivy Patel,929735321107686893,user,4,2025-10-30 12:00:00
+33,user5@example.com,pbkdf2_sha256$100000$user5@example.com$ab73b71cc52c2d9191e886c137119dc5df27d58e705506e21abac9bf880b7476,Test User 5,677136496567232651,user,5,2026-06-22 12:00:00
+34,marcus.kim@example.com,pbkdf2_sha256$100000$marcus.kim@example.com$36bfcbb4523bab0ad4c357cd694f8c942470f29e718b1a780bee32b44467b15e,Marcus Kim,685295455530922407,user,5,2025-12-18 12:00:00
+35,owen.johnson@example.com,pbkdf2_sha256$100000$owen.johnson@example.com$aec49eb4a02aa91e3f0d6b382c83fdee4ace1927a8e319ed2092c53b5556d47d,Owen Johnson,286253360305006689,user,5,2026-04-26 12:00:00
+36,kai.davis@example.com,pbkdf2_sha256$100000$kai.davis@example.com$cd8d9d8e4f2ee37662dfee198305fbe507197dbe9b7ae0f71b2825052b5db8b1,Kai Davis,473726491639574196,user,5,2026-11-03 12:00:00
+37,ruby.patel@example.com,pbkdf2_sha256$100000$ruby.patel@example.com$beb8eafded508967f3208a137aa1878166f5bdbc3e44d2330cf5e60888f60d85,Ruby Patel,518488332978841649,user,5,2026-09-07 12:00:00
+38,mei.chen@example.com,pbkdf2_sha256$100000$mei.chen@example.com$067c5780680d2074c626252fc9e39c156eccc8ee09a36bc5ef4973250f82c534,Mei Chen,198751700884089863,user,5,2026-10-05 12:00:00
+39,ruby.garcia@example.com,pbkdf2_sha256$100000$ruby.garcia@example.com$0b9157b6495094d5c6d7ee5e645719af6dbf7182a1b21b2b09b1dddb998b7133,Ruby Garcia,244992004643600820,user,5,2026-02-04 12:00:00
+40,user6@example.com,pbkdf2_sha256$100000$user6@example.com$1e4234570df9944edf09c5eabb9375c76d92844b3ef37eef30d61960fcd4373f,Test User 6,647963273465916940,user,6,2026-08-30 12:00:00
+41,ravi.davis@example.com,pbkdf2_sha256$100000$ravi.davis@example.com$a873492b51620eb8f6c3a33b31f182e0f4ca23bec724a876b7e9588d26fd7705,Ravi Davis,970761487223705339,user,6,2025-12-28 12:00:00
+42,owen.torres@example.com,pbkdf2_sha256$100000$owen.torres@example.com$ee5ae2d24e964f7ce4a193871e66099929b787c09b9c5b73c4dbf0892150b33a,Owen Torres,849258387701869881,user,6,2026-05-28 12:00:00
+43,elena.rivera@example.com,pbkdf2_sha256$100000$elena.rivera@example.com$587f0bd888c3b8be763299ab75d0bbb07a8ef2fdab7577219c4eed1aa5e47334,Elena Rivera,239508343668775055,user,6,2026-02-12 12:00:00
+44,lily.chen@example.com,pbkdf2_sha256$100000$lily.chen@example.com$48674a8f2acc2059aeccd4fded511deb1f5489ebc3181a048d29698fca289b7d,Lily Chen,124250851389130395,user,6,2026-10-02 12:00:00
+45,caleb.patel@example.com,pbkdf2_sha256$100000$caleb.patel@example.com$512f6c65b42ea7d0ccaf094db7d7fa80bdad25f508c5f17cdd6794e3c582b5c6,Caleb Patel,827612177887072366,user,6,2026-09-28 12:00:00
+46,priya.chen@example.com,pbkdf2_sha256$100000$priya.chen@example.com$dde709bf26669e9488577e561fbc7997932f4813dcbb6c8bec228c38b35af2d7,Priya Chen,136216675662142246,user,6,2026-09-30 12:00:00
+47,user7@example.com,pbkdf2_sha256$100000$user7@example.com$d69480baf7a7a6684becadd9212bec035c72d131b8db21491b052d356bff719f,Test User 7,692781649807389971,user,7,2026-05-18 12:00:00
+48,grace.khan@example.com,pbkdf2_sha256$100000$grace.khan@example.com$078b7929f298c5cc7d78161bd1b0dc8be58307e0754a9bfdaf96470b58cf5746,Grace Khan,721694399597263162,user,7,2026-02-28 12:00:00
+49,leo.lee@example.com,pbkdf2_sha256$100000$leo.lee@example.com$b51ab2f11c280ca71dee1d595e18d434620f735509dd6631ab443145d95a6587,Leo Lee,644952595521903427,user,7,2026-01-15 12:00:00
+50,lily.park@example.com,pbkdf2_sha256$100000$lily.park@example.com$a29bc3d5002baded859cdccafb3b3779365d66a4f52a5c47aa353a780723d2c1,Lily Park,208750243494802527,user,7,2026-04-09 12:00:00
+51,noah.khan@example.com,pbkdf2_sha256$100000$noah.khan@example.com$e7d3c9a42b37257bb5aeed5cc6d5efc218af48f52c149db17250d43320979ed4,Noah Khan,588352905656745695,user,7,2026-03-28 12:00:00
+52,tyler.rivera@example.com,pbkdf2_sha256$100000$tyler.rivera@example.com$07eac4fd6350e2add2e7379399100dd96077d29494993b4e17b043491ca1e2b4,Tyler Rivera,853382879163162211,user,7,2026-10-07 12:00:00
+53,noah.nguyen@example.com,pbkdf2_sha256$100000$noah.nguyen@example.com$c670cbaf3dff01f32e89ba1fd8e0b7c6aceb7544a481de5e5b5ff2771edd2d83,Noah Nguyen,491189266579600555,user,7,2026-04-11 12:00:00
+54,user8@example.com,pbkdf2_sha256$100000$user8@example.com$794c29897314f019ac957763cf516514e3f28e6fa6afc2a308bb182bb5519aca,Test User 8,320888313675378948,user,8,2026-09-09 12:00:00
+55,kai.rivera@example.com,pbkdf2_sha256$100000$kai.rivera@example.com$273aa6c44bf62e8aa8806386e4caf530398986cce80ae35507efc80b52b35366,Kai Rivera,311547306011422561,user,8,2026-08-24 12:00:00
+56,grace.rivera@example.com,pbkdf2_sha256$100000$grace.rivera@example.com$f64fdcea87fa76451bba539b273d4158173dd17ab09474e0adaa7aecdc284da6,Grace Rivera,610894963002469522,user,8,2026-06-29 12:00:00
+57,leah.kim@example.com,pbkdf2_sha256$100000$leah.kim@example.com$1f4b2eeb401826bcbe9553bc2fdfb68e1d990b5a454aa420269b93236d100c24,Leah Kim,291743653394472384,user,8,2026-10-09 12:00:00
+58,tyler.park@example.com,pbkdf2_sha256$100000$tyler.park@example.com$3cbe45d96449d19f27a6792e4fb6e8dafb4fd3de64179d7c58cde03bd80e7e37,Tyler Park,289813674716871376,user,8,2026-03-02 12:00:00
+59,samir.patel@example.com,pbkdf2_sha256$100000$samir.patel@example.com$644b024af89423d8ef87002a7ed0d53c41f9af3b268b9e61ad75c5ab7398bf65,Samir Patel,428869972841033146,user,8,2026-04-18 12:00:00
+60,fatima.torres@example.com,pbkdf2_sha256$100000$fatima.torres@example.com$09cea1da99438c42efc269ebafc1c610ec937c3f8d22033df5361b713c7772d8,Fatima Torres,928268348338890209,user,8,2026-01-23 12:00:00

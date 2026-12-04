@@ -1,0 +1,81 @@
+id,chapter_id,created_by,title,subject,description,location,lesson_date,start_time,volunteers_needed,status,created_at
+1,1,7,Solar Ovens,Energy,"Pizza-box ovens that melt s'mores. [Bot test: REMIND: 5 days out, 1/4 filled]",Room 175,2026-12-08,16:00,4,scheduled,2026-11-27 12:00:00
+2,2,13,Build a Paper Circuit,Electronics,LED + copper tape greeting cards. [Bot test: NO REMINDER: 5 days out but filled],Room 112,2026-12-08,13:00,3,scheduled,2026-11-21 12:00:00
+3,3,20,Density Rainbow,Chemistry,"Layer liquids by density. [Bot test: REMIND: 3 days out, 0/3 filled]",Room 245,2026-12-06,16:00,3,scheduled,2026-11-17 12:00:00
+4,4,31,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy. [Bot test: REMIND: 3 days out, 4/5 filled (one short)]",Room 120,2026-12-06,10:00,5,scheduled,2026-11-28 12:00:00
+5,5,33,Extract Strawberry DNA,Biology,"Soap, salt and rubbing alcohol. [Bot test: REMIND: 1 day out, 1/2 filled]",Room 217,2026-12-04,13:00,2,scheduled,2026-11-25 12:00:00
+6,6,42,Density Rainbow,Chemistry,Layer liquids by density. [Bot test: NO REMINDER: 1 day out but filled],Room 133,2026-12-04,16:30,3,scheduled,2026-11-11 12:00:00
+7,7,52,Binary Bracelets,Coding,Spell your initials in beads. [Bot test: NO REMINDER: 1 day out but cancelled],Room 241,2026-12-04,16:30,3,cancelled,2026-11-27 12:00:00
+8,8,55,Build a Lever,Physics,Simple machines with rulers and coins. [Bot test: NO REMINDER: 2 days out is not a reminder day],Room 167,2026-12-05,15:30,3,scheduled,2026-11-25 12:00:00
+9,1,7,Egg Drop Challenge,Engineering,Design a contraption to protect an egg. [Bot test: NO REMINDER: 4 days out is not a reminder day],Room 169,2026-12-07,16:30,2,scheduled,2026-11-13 12:00:00
+10,1,10,Build a Lever,Physics,Simple machines with rulers and coins.,Room 225,2026-11-17,16:30,3,completed,2026-11-02 12:00:00
+11,1,10,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 102,2026-10-26,15:30,3,completed,2026-10-06 12:00:00
+12,1,8,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 153,2026-10-04,16:00,2,completed,2026-09-26 12:00:00
+13,1,12,Constellation Viewers,Astronomy,Pinhole star projectors.,Room 145,2026-11-15,10:00,3,completed,2026-11-03 12:00:00
+14,1,9,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 109,2026-10-11,10:00,3,completed,2026-10-01 12:00:00
+15,1,9,Extract Strawberry DNA,Biology,"Soap, salt and rubbing alcohol.",Room 237,2026-12-26,16:30,4,scheduled,2026-12-03 12:00:00
+16,1,8,Intro to Scratch,Coding,Make a sprite move and talk.,Room 109,2026-12-25,15:30,2,scheduled,2026-11-30 12:00:00
+17,1,6,Marshmallow Towers,Engineering,Tallest freestanding tower wins.,Room 198,2026-12-29,13:00,6,scheduled,2026-12-03 12:00:00
+18,1,10,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 179,2026-12-16,10:00,4,scheduled,2026-11-30 12:00:00
+19,1,10,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 182,2027-01-05,10:00,2,scheduled,2026-12-03 12:00:00
+20,2,18,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 121,2026-10-11,16:30,5,completed,2026-09-29 12:00:00
+21,2,16,Density Rainbow,Chemistry,Layer liquids by density.,Room 202,2026-10-25,16:00,5,completed,2026-10-06 12:00:00
+22,2,16,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy.",Room 229,2026-10-26,10:00,5,completed,2026-10-09 12:00:00
+23,2,15,Balloon Rockets,Physics,Newton's third law with string and straws.,Room 238,2026-11-15,15:30,2,completed,2026-10-29 12:00:00
+24,2,16,Binary Bracelets,Coding,Spell your initials in beads.,Room 115,2026-11-09,16:00,2,completed,2026-10-19 12:00:00
+25,2,17,Binary Bracelets,Coding,Spell your initials in beads.,Room 156,2027-01-04,10:00,4,scheduled,2026-12-03 12:00:00
+26,2,13,Intro to Scratch,Coding,Make a sprite move and talk.,Room 200,2027-01-07,13:00,5,scheduled,2026-12-03 12:00:00
+27,2,13,Build a Paper Circuit,Electronics,LED + copper tape greeting cards.,Room 189,2027-01-08,16:00,5,scheduled,2026-12-03 12:00:00
+28,3,22,Build a Lever,Physics,Simple machines with rulers and coins.,Room 219,2026-10-31,16:30,3,completed,2026-10-21 12:00:00
+29,3,25,Build a Lever,Physics,Simple machines with rulers and coins.,Room 150,2026-10-25,15:30,2,completed,2026-10-06 12:00:00
+30,3,19,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 188,2026-10-23,13:00,4,completed,2026-10-13 12:00:00
+31,3,25,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 145,2027-01-07,13:00,5,scheduled,2026-12-03 12:00:00
+32,3,25,Density Rainbow,Chemistry,Layer liquids by density.,Room 186,2027-01-06,15:30,3,scheduled,2026-12-03 12:00:00
+33,3,24,Extract Strawberry DNA,Biology,"Soap, salt and rubbing alcohol.",Room 171,2026-12-22,13:00,5,scheduled,2026-12-03 12:00:00
+34,4,32,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 225,2026-11-15,10:00,5,completed,2026-10-24 12:00:00
+35,4,32,Density Rainbow,Chemistry,Layer liquids by density.,Room 149,2026-11-14,16:30,5,completed,2026-11-04 12:00:00
+36,4,27,Balloon Rockets,Physics,Newton's third law with string and straws.,Room 241,2026-11-22,16:30,2,completed,2026-11-14 12:00:00
+37,4,29,Intro to Scratch,Coding,Make a sprite move and talk.,Room 222,2026-11-09,15:30,5,completed,2026-11-01 12:00:00
+38,4,31,Marshmallow Towers,Engineering,Tallest freestanding tower wins.,Room 115,2027-01-15,13:00,5,scheduled,2026-12-03 12:00:00
+39,4,27,Solar Ovens,Energy,Pizza-box ovens that melt s'mores.,Room 159,2027-01-16,16:30,3,scheduled,2026-12-03 12:00:00
+40,4,32,Balloon Rockets,Physics,Newton's third law with string and straws.,Room 150,2026-12-23,10:00,4,cancelled,2026-11-28 12:00:00
+41,4,27,Balloon Rockets,Physics,Newton's third law with string and straws.,Room 219,2027-01-14,16:30,4,scheduled,2026-12-03 12:00:00
+42,4,28,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy.",Room 220,2026-12-26,13:00,6,scheduled,2026-12-03 12:00:00
+43,4,31,Balloon Rockets,Physics,Newton's third law with string and straws.,Room 109,2027-01-09,10:00,3,scheduled,2026-12-03 12:00:00
+44,5,37,Binary Bracelets,Coding,Spell your initials in beads.,Room 227,2026-11-18,10:00,5,completed,2026-10-31 12:00:00
+45,5,38,Solar Ovens,Energy,Pizza-box ovens that melt s'mores.,Room 139,2026-11-23,10:00,3,completed,2026-11-13 12:00:00
+46,5,34,Intro to Scratch,Coding,Make a sprite move and talk.,Room 230,2026-10-26,16:00,5,completed,2026-10-07 12:00:00
+47,5,35,Marshmallow Towers,Engineering,Tallest freestanding tower wins.,Room 148,2027-01-12,16:00,4,scheduled,2026-12-03 12:00:00
+48,5,36,Marshmallow Towers,Engineering,Tallest freestanding tower wins.,Room 109,2027-01-02,16:00,5,scheduled,2026-12-03 12:00:00
+49,5,36,Constellation Viewers,Astronomy,Pinhole star projectors.,Room 181,2026-12-30,10:00,5,scheduled,2026-12-03 12:00:00
+50,5,36,Density Rainbow,Chemistry,Layer liquids by density.,Room 244,2026-12-18,16:00,4,scheduled,2026-11-25 12:00:00
+51,5,38,Density Rainbow,Chemistry,Layer liquids by density.,Room 165,2026-12-18,10:00,3,scheduled,2026-11-27 12:00:00
+52,5,36,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 177,2027-01-05,16:00,4,scheduled,2026-12-03 12:00:00
+53,6,46,Solar Ovens,Energy,Pizza-box ovens that melt s'mores.,Room 158,2026-10-14,13:00,2,completed,2026-09-28 12:00:00
+54,6,45,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 124,2026-10-18,15:30,3,completed,2026-10-07 12:00:00
+55,6,42,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 235,2026-11-22,13:00,5,completed,2026-10-29 12:00:00
+56,6,44,Build a Paper Circuit,Electronics,LED + copper tape greeting cards.,Room 131,2026-11-05,10:00,4,completed,2026-10-21 12:00:00
+57,6,40,Build a Lever,Physics,Simple machines with rulers and coins.,Room 135,2026-11-11,15:30,5,completed,2026-10-22 12:00:00
+58,6,42,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy.",Room 108,2027-01-09,16:30,5,scheduled,2026-12-03 12:00:00
+59,6,46,Density Rainbow,Chemistry,Layer liquids by density.,Room 244,2026-12-30,16:00,6,cancelled,2026-12-03 12:00:00
+60,6,42,Constellation Viewers,Astronomy,Pinhole star projectors.,Room 137,2026-12-22,13:00,2,scheduled,2026-12-03 12:00:00
+61,6,46,Build a Paper Circuit,Electronics,LED + copper tape greeting cards.,Room 160,2026-12-17,13:00,2,scheduled,2026-11-29 12:00:00
+62,7,51,Solar Ovens,Energy,Pizza-box ovens that melt s'mores.,Room 127,2026-10-31,10:00,2,completed,2026-10-13 12:00:00
+63,7,50,Constellation Viewers,Astronomy,Pinhole star projectors.,Room 127,2026-10-31,10:00,2,completed,2026-10-12 12:00:00
+64,7,52,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy.",Room 183,2026-10-21,10:00,3,completed,2026-09-27 12:00:00
+65,7,49,Density Rainbow,Chemistry,Layer liquids by density.,Room 216,2026-10-05,10:00,3,completed,2026-09-15 12:00:00
+66,7,53,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 133,2026-11-24,13:00,2,completed,2026-11-06 12:00:00
+67,7,51,Egg Drop Challenge,Engineering,Design a contraption to protect an egg.,Room 154,2026-12-31,16:00,2,scheduled,2026-12-03 12:00:00
+68,7,51,Egg Drop Challenge,Engineering,Design a contraption to protect an egg.,Room 157,2027-01-01,10:00,2,scheduled,2026-12-03 12:00:00
+69,7,47,Extract Strawberry DNA,Biology,"Soap, salt and rubbing alcohol.",Room 146,2026-12-28,16:00,4,scheduled,2026-12-03 12:00:00
+70,7,47,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 235,2026-12-18,16:00,6,scheduled,2026-12-03 12:00:00
+71,7,50,Volcano Reactions,Chemistry,"Acid-base reactions, safely messy.",Room 169,2027-01-09,16:00,4,scheduled,2026-12-03 12:00:00
+72,7,48,Build a Paper Circuit,Electronics,LED + copper tape greeting cards.,Room 177,2027-01-16,16:00,4,scheduled,2026-12-03 12:00:00
+73,8,59,Build a Paper Circuit,Electronics,LED + copper tape greeting cards.,Room 210,2026-11-23,16:00,4,completed,2026-11-01 12:00:00
+74,8,57,Extract Strawberry DNA,Biology,"Soap, salt and rubbing alcohol.",Room 246,2026-10-06,10:00,5,completed,2026-09-11 12:00:00
+75,8,57,Marshmallow Towers,Engineering,Tallest freestanding tower wins.,Room 234,2026-11-15,15:30,5,completed,2026-10-21 12:00:00
+76,8,58,Density Rainbow,Chemistry,Layer liquids by density.,Room 139,2026-12-25,15:30,3,scheduled,2026-12-03 12:00:00
+77,8,60,Build a Lever,Physics,Simple machines with rulers and coins.,Room 180,2027-01-14,16:00,6,scheduled,2026-12-03 12:00:00
+78,8,57,Robot Arm from Syringes,Engineering,Hydraulics with cardboard.,Room 246,2027-01-13,16:00,6,scheduled,2026-12-03 12:00:00
+79,8,57,Water Filters,Environmental,"Sand, gravel and charcoal filters.",Room 234,2026-12-24,13:00,6,scheduled,2026-12-03 12:00:00
+80,8,56,Constellation Viewers,Astronomy,Pinhole star projectors.,Room 120,2027-01-16,13:00,5,scheduled,2026-12-03 12:00:00
