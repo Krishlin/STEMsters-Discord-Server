@@ -1,11 +1,18 @@
+import csv
 import sqlite3
 from datetime import date
 from pathlib import Path
 
 import pytest
 
-from queries import lessons_needing_reminder, visible_chapter_ids, visible_lessons
-from seed import BOT_CASES, CHAPTERS, OFFICER_CHAPTERS, build
+from discordBot.db.queries import (
+    all_chapters,
+    lessons_needing_reminder,
+    record_reminder_sent,
+    visible_chapter_ids,
+    visible_lessons,
+)
+from discordBot.db.seed import BOT_CASES, CHAPTERS, OFFICER_CHAPTERS, build
 
 TODAY = date(2026, 12, 13)
 
@@ -48,6 +55,15 @@ def test_role_scoping(conn):
     assert {row["chapter_id"] for row in visible_lessons(conn, uid)} == {3}
 
 
+def test_all_chapters_returns_every_field_in_id_order(conn):
+    rows = all_chapters(conn)
+
+    assert [row["id"] for row in rows] == list(range(1, len(CHAPTERS) + 1))
+    assert set(rows[0].keys()) == {
+        "id", "name", "school", "city", "discord_channel_id", "is_trial", "created_at"
+    }
+
+
 def test_bot_reminders_match_hand_placed_cases(conn):
     due = lessons_needing_reminder(conn, TODAY)
     expected = sum(1 for case in BOT_CASES if case[5].startswith("REMIND"))
@@ -61,3 +77,34 @@ def test_bot_reminders_match_hand_placed_cases(conn):
     conn.execute("INSERT INTO reminders_sent VALUES (?, ?, '2026-12-13 09:00:00')",
                  (first["id"], days_before))
     assert len(lessons_needing_reminder(conn, TODAY)) == expected - 1
+
+
+def test_record_reminder_sent_updates_database_and_csv(conn, tmp_path: Path):
+    first = lessons_needing_reminder(conn, TODAY)[0]
+    days_before = (date.fromisoformat(first["lesson_date"]) - TODAY).days
+    csv_path = tmp_path / "reminders_sent.csv"
+    csv_path.write_text(
+        "lesson_id,days_before,sent_at\n",
+        encoding="utf-8",
+    )
+
+    record_reminder_sent(
+        conn,
+        first["id"],
+        days_before,
+        "2026-12-13 09:00:00",
+        csv_path,
+    )
+
+    assert conn.execute(
+        "SELECT lesson_id, days_before, sent_at FROM reminders_sent"
+    ).fetchall() == [(first["id"], days_before, "2026-12-13 09:00:00")]
+
+    with csv_path.open("r", newline="", encoding="utf-8") as csv_file:
+        rows = list(csv.DictReader(csv_file))
+
+    assert rows == [{
+        "lesson_id": str(first["id"]),
+        "days_before": str(days_before),
+        "sent_at": "2026-12-13 09:00:00",
+    }]

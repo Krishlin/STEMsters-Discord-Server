@@ -4,10 +4,55 @@ Not a required API — just shows the role scoping and the reminder rule
 against the schema so both teams test against the same definitions.
 """
 
+import csv
 import sqlite3
 from datetime import date, timedelta
+from pathlib import Path
 
 REMINDER_DAYS = (5, 3, 1)
+
+
+def record_reminder_sent(
+    conn: sqlite3.Connection,
+    lesson_id: int,
+    days_before: int,
+    sent_at: str,
+    csv_path: Path | None = None,
+) -> None:
+    """Record a sent reminder in SQLite and its CSV mirror."""
+    if csv_path is None:
+        csv_path = Path(__file__).resolve().parent / "csv" / "reminders_sent.csv"
+
+    conn.execute(
+        "INSERT INTO reminders_sent (lesson_id, days_before, sent_at) VALUES (?, ?, ?)",
+        (lesson_id, days_before, sent_at),
+    )
+
+    try:
+        with csv_path.open("r", newline="", encoding="utf-8") as csv_file:
+            reader = csv.DictReader(csv_file)
+            fieldnames = reader.fieldnames
+
+        expected_fieldnames = ["lesson_id", "days_before", "sent_at"]
+        if fieldnames != expected_fieldnames:
+            raise ValueError(
+                f"Unexpected CSV header in {csv_path}: expected {expected_fieldnames}"
+            )
+
+        with csv_path.open("a", newline="", encoding="utf-8") as csv_file:
+            writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
+            writer.writerow(
+                {
+                    "lesson_id": lesson_id,
+                    "days_before": days_before,
+                    "sent_at": sent_at,
+                }
+            )
+    except Exception:
+        conn.rollback()
+        raise
+
+    conn.commit()
 
 
 def visible_chapter_ids(conn: sqlite3.Connection, user_id: int) -> list[int]:
@@ -29,6 +74,12 @@ def visible_chapter_ids(conn: sqlite3.Connection, user_id: int) -> list[int]:
     else:
         return [chapter_id]
     return [r[0] for r in rows]
+
+
+def all_chapters(conn: sqlite3.Connection) -> list[sqlite3.Row]:
+    """All chapters, including every chapter field, ordered by id."""
+    conn.row_factory = sqlite3.Row
+    return conn.execute("SELECT * FROM chapters ORDER BY id").fetchall()
 
 
 def visible_lessons(conn: sqlite3.Connection, user_id: int) -> list[sqlite3.Row]:

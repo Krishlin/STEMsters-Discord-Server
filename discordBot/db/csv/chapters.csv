@@ -1,0 +1,9 @@
+id,name,school,city,discord_channel_id,is_trial,created_at
+1,Northside,Northside Elementary,Austin,1578614681613107201,0,2024-12-06 12:00:00
+2,Lakeview,Lakeview Middle School,Austin,1578614683995471915,0,2024-10-15 12:00:00
+3,Cedar Park,Cedar Park Library,Cedar Park,1578614685471744021,0,2025-07-07 12:00:00
+4,Riverbend,Riverbend Community Center,Round Rock,1578614687111585912,0,2025-09-07 12:00:00
+5,Hillcrest,Hillcrest Elementary,Pflugerville,1578614688810405950,0,2024-07-30 12:00:00
+6,Oak Hollow,Oak Hollow Middle School,Georgetown,1578614690118893719,0,2024-12-31 12:00:00
+7,Westgate,Westgate Boys & Girls Club,San Marcos,1578614691138240668,0,2025-10-14 12:00:00
+8,Pine Ridge,Pine Ridge Elementary,Leander,1578614692866166884,0,2025-07-02 12:00:00
