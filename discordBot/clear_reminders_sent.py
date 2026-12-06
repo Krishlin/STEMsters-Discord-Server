@@ -42,8 +42,8 @@ def main() -> int:
             print(f"Sent reminder records to clear: {count}")
 
             if not args.yes:
-                confirmation = input("Type 'yes' to clear these records: ")
-                if confirmation != "yes":
+                confirmation = input("Type 'y' to clear these records: ")
+                if confirmation != "y":
                     print("Cancelled; no records were deleted.")
                     return 0
 
