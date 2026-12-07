@@ -82,6 +82,8 @@ npm test
 
 ## Keeping it running
 
+> **Needs a host.** This bot is not deployed anywhere yet. STEMsters needs somewhere to host it (and any future bots) before it can watch the real server. Options checked so far are in [GUIDE.md section 7.6](GUIDE.md#76-hosting-options-checked-so-far).
+
 The bot only works while `npm start` is running. For always-on use, run it on any machine or small host that runs Node (Railway, Render, Fly.io, a Raspberry Pi), set `DISCORD_TOKEN` as an environment variable there, and give it a persistent volume for `RULES_PATH`.
 
 ## Limits

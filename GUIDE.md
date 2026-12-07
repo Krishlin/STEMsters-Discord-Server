@@ -262,6 +262,8 @@ If you want rules in place before anyone uses `/alerts`, copy `config.example.js
 
 ## 7. Deploying
 
+> **Status: no host yet.** The bot has been built and tested end to end in a private test server, but it is not deployed anywhere, so it only runs while someone starts it by hand. **STEMsters needs somewhere to host this bot (and any other bots we add) before it can watch the real server.** Someone needs to pick a host and own it. See [7.6 Hosting options checked so far](#76-hosting-options-checked-so-far).
+
 ### 7.1 What any host must provide
 
 | Need | Why |
@@ -354,6 +356,21 @@ Rules are saved in `data/rules.json` inside the project folder on these hosts, w
 - **VPS or Pi:** `git pull && npm ci --omit=dev && sudo systemctl restart keyword-alerts`.
 
 Updating causes a few seconds of downtime during the restart. Messages posted in that window are not alerted on.
+
+### 7.6 Hosting options checked so far
+
+Nothing is deployed. These are the free options looked at on 2026-12-02, from each provider's own pages. Free tiers change often, so recheck before relying on any of them.
+
+| Host | What its pages say | Fit |
+| --- | --- | --- |
+| **Railway Free plan** | $0 with $1 of monthly usage credit, no card, 0.5 GB volume. A service holding a websocket stays awake. At about $10 per GB of memory per month, the bot's ~52 MB (measured without connecting) would cost roughly $0.50 a month. | Best fit on paper, but the $1 limit is tight. The account used for the attempt was told "Your trial has expired. Please select a plan", so a free plan may need to be chosen first. Not deployed. |
+| **Oracle Cloud Always Free** | Always-on VMs with disk, but "idle" instances (7-day 95th percentile CPU, network and, on Arm, memory all under 20%) may be reclaimed. | Free, but a quiet bot would count as idle. Setup is more involved. |
+| **Google Cloud e2-micro** | One free VM in us-west1, us-central1 or us-east1, billing account required. | Could not confirm whether its public IPv4 address is charged. |
+| **Render Free** | No free background workers, and free web services have no persistent disk and spin down. | Does not work for this bot. |
+| **Vercel** | Serverless functions only. | Cannot run it. Reading messages needs a long-lived gateway connection. |
+| **A spare computer or Raspberry Pi** | Free. | Must stay on, and its network must not block `discord.com`. |
+
+Open questions for whoever owns hosting: who pays (if anything), whose account it lives under, and whether the same host will run future STEMsters bots. One host can run several bots as separate processes or services, each with its own token and its own persistent volume.
 
 ## 8. Going live in the real server
 
